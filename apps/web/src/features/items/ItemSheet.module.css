@@ -1,0 +1,80 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.full {
+  max-width: 100%;
+  max-height: 45vh;
+  margin: auto;
+  object-fit: contain;
+}
+
+.disc {
+  width: 180px;
+  aspect-ratio: 1;
+  animation: spin 3s linear infinite paused;
+}
+
+.spin {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.audio {
+  width: 100%;
+}
+
+.quote {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #ffe9a8;
+  font: 600 22px Caveat, cursive;
+  overflow-wrap: anywhere;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quote small {
+  display: block;
+  margin-top: 8px;
+  text-align: right;
+  font: 15px 'Instrument Serif', serif;
+  opacity: .65;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fileBtn {
+  display: inline-block;
+  border-radius: 25px;
+  padding: 9px 15px;
+  background: #e9dfc8;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 15px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .disc {
+    animation: none;
+  }
+}
+

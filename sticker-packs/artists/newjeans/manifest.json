@@ -1,0 +1,80 @@
+{
+  "id": "artists/newjeans",
+  "label": "newjeans",
+  "category": "artists",
+  "subCategory": "newjeans",
+  "version": 1,
+  "updatedAt": "2026-12-22T11:33:59.246852Z",
+  "items": [
+    {
+      "id": "artists-newjeans-new-jeans-stickers",
+      "label": "New jeans stickers",
+      "src": "artists/newjeans/new-jeans-stickers.webp",
+      "aspect": "300:512",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "new",
+        "jeans",
+        "stickers"
+      ],
+      "updatedAt": "2026-12-21T19:57:57.378Z",
+      "driveId": "1giFkUsjwfMk8P8sKq_mKfXfOfG3ADVvM"
+    },
+    {
+      "id": "artists-newjeans-newjeans-get-up-album-bunny-beach-bag-honey-ver-stickers",
+      "label": "NewJeans ‘Get Up’ Album Bunny Beach Bag Honey ver Stickers",
+      "src": "artists/newjeans/newjeans-get-up-album-bunny-beach-bag-honey-ver-stickers.webp",
+      "aspect": "336:512",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "get",
+        "up",
+        "album",
+        "bunny",
+        "beach",
+        "bag",
+        "honey",
+        "ver",
+        "stickers"
+      ],
+      "updatedAt": "2026-12-21T19:57:48.502Z",
+      "driveId": "1nmIJQs2gRL_AL-Q0KttURc_qJ1Wv663K"
+    },
+    {
+      "id": "artists-newjeans-newjeans-sticker",
+      "label": "Newjeans Sticker",
+      "src": "artists/newjeans/newjeans-sticker.webp",
+      "aspect": "512:512",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "sticker"
+      ],
+      "updatedAt": "2026-12-21T19:58:25.482Z",
+      "driveId": "1HzYwcCgGYeVhIpmevhXi0zSBTdC9ux2m"
+    },
+    {
+      "id": "artists-newjeans-newjeans-stickers",
+      "label": "Newjeans stickers ꨄ︎ᵎᵎ",
+      "src": "artists/newjeans/newjeans-stickers.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "stickers"
+      ],
+      "updatedAt": "2026-12-21T19:57:22.099Z",
+      "driveId": "13tSRkC_qUQRtZ8VDjdCAFBQFinzEmD8R"
+    }
+  ]
+}

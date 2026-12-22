@@ -1,0 +1,68 @@
+{
+  "id": "christmas",
+  "label": "Christmas",
+  "category": "christmas",
+  "subCategory": null,
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.812359Z",
+  "items": [
+    {
+      "id": "xmas-01",
+      "label": "Christmas 01",
+      "src": "packs/christmas/xmas-01.png",
+      "aspect": "736:1263",
+      "w": 55,
+      "packId": "christmas",
+      "width": 55,
+      "category": "christmas",
+      "subCategory": null,
+      "tags": [
+        "christmas",
+        "xmas",
+        "01"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.237030Z"
+    },
+    {
+      "id": "xmas-02",
+      "label": "Christmas 02",
+      "src": "packs/christmas/xmas-02.png",
+      "aspect": "110:83",
+      "w": 22,
+      "packId": "christmas",
+      "width": 22,
+      "category": "christmas",
+      "subCategory": null,
+      "tags": [
+        "christmas",
+        "xmas",
+        "02"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.250197Z"
+    },
+    {
+      "id": "xmas-03",
+      "label": "Christmas 03",
+      "src": "packs/christmas/xmas-03.png",
+      "aspect": "144:174",
+      "w": 34,
+      "screen": [
+        5.56,
+        4.02,
+        89.58,
+        75.29
+      ],
+      "packId": "christmas",
+      "width": 34,
+      "category": "christmas",
+      "subCategory": null,
+      "tags": [
+        "christmas",
+        "xmas",
+        "03"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.263495Z"
+    }
+  ],
+  "defaultWidth": 34
+}

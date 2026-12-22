@@ -1,0 +1,26 @@
+{
+  "id": "artists/billie",
+  "label": "billie",
+  "category": "artists",
+  "subCategory": "billie",
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.580365Z",
+  "items": [
+    {
+      "id": "artists-billie-billie-eilish",
+      "packId": "artists/billie",
+      "label": "billie eilish",
+      "src": "packs/artists/billie/billie-eilish.webp",
+      "aspect": "337:476",
+      "category": "artists",
+      "subCategory": "billie",
+      "tags": [
+        "artists",
+        "billie",
+        "eilish"
+      ],
+      "updatedAt": "2026-12-21T19:44:04.517Z",
+      "driveId": "1pDRHZoNPFzLWD6-fEtIbYKDjD-kAHjOK"
+    }
+  ]
+}

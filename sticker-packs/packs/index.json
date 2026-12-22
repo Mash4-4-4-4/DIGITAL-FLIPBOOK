@@ -1,0 +1,438 @@
+{
+  "updatedAt": "2026-12-22T12:11:22.776037Z",
+  "packs": [
+    {
+      "id": "alphabets",
+      "label": "Alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "version": 1,
+      "count": 74,
+      "manifest": "alphabets/manifest.json",
+      "path": "alphabets",
+      "defaultWidth": 14
+    },
+    {
+      "id": "artists/arii",
+      "label": "arii",
+      "category": "artists",
+      "subCategory": "arii",
+      "version": 1,
+      "count": 3,
+      "manifest": "artists/arii/manifest.json",
+      "path": "artists/arii"
+    },
+    {
+      "id": "artists/billie",
+      "label": "billie",
+      "category": "artists",
+      "subCategory": "billie",
+      "version": 1,
+      "count": 1,
+      "manifest": "artists/billie/manifest.json",
+      "path": "artists/billie"
+    },
+    {
+      "id": "artists/bts",
+      "label": "bts",
+      "category": "artists",
+      "subCategory": "bts",
+      "version": 1,
+      "count": 3,
+      "manifest": "artists/bts/manifest.json",
+      "path": "artists/bts"
+    },
+    {
+      "id": "artists/enhypen",
+      "label": "enhypen",
+      "category": "artists",
+      "subCategory": "enhypen",
+      "version": 1,
+      "count": 1,
+      "manifest": "artists/enhypen/manifest.json",
+      "path": "artists/enhypen"
+    },
+    {
+      "id": "artists/illit",
+      "label": "illit",
+      "category": "artists",
+      "subCategory": "illit",
+      "version": 1,
+      "count": 2,
+      "manifest": "artists/illit/manifest.json",
+      "path": "artists/illit"
+    },
+    {
+      "id": "artists/newjeans",
+      "label": "newjeans",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "version": 1,
+      "count": 3,
+      "manifest": "artists/newjeans/manifest.json",
+      "path": "artists/newjeans"
+    },
+    {
+      "id": "artists/weekend",
+      "label": "weekend",
+      "category": "artists",
+      "subCategory": "weekend",
+      "version": 1,
+      "count": 1,
+      "manifest": "artists/weekend/manifest.json",
+      "path": "artists/weekend"
+    },
+    {
+      "id": "cameras",
+      "label": "Cameras",
+      "category": "cameras",
+      "subCategory": null,
+      "version": 1,
+      "count": 10,
+      "manifest": "cameras/manifest.json",
+      "path": "cameras",
+      "defaultWidth": 48
+    },
+    {
+      "id": "cascets",
+      "label": "cascets",
+      "category": "cascets",
+      "subCategory": null,
+      "version": 1,
+      "count": 4,
+      "manifest": "cascets/manifest.json",
+      "path": "cascets"
+    },
+    {
+      "id": "cds",
+      "label": "CDs",
+      "category": "cds",
+      "subCategory": null,
+      "version": 1,
+      "count": 41,
+      "manifest": "cds/manifest.json",
+      "path": "cds",
+      "defaultWidth": 32
+    },
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "category": "christmas",
+      "subCategory": null,
+      "version": 1,
+      "count": 3,
+      "manifest": "christmas/manifest.json",
+      "path": "christmas",
+      "defaultWidth": 34
+    },
+    {
+      "id": "coffee",
+      "label": "Coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "version": 1,
+      "count": 19,
+      "manifest": "coffee/manifest.json",
+      "path": "coffee",
+      "defaultWidth": 22
+    },
+    {
+      "id": "digi-cams",
+      "label": "digi cams",
+      "category": "digi-cams",
+      "subCategory": null,
+      "version": 1,
+      "count": 9,
+      "manifest": "digi-cams/manifest.json",
+      "path": "digi-cams"
+    },
+    {
+      "id": "flowers",
+      "label": "Flowers",
+      "category": "flowers",
+      "subCategory": null,
+      "version": 1,
+      "count": 26,
+      "manifest": "flowers/manifest.json",
+      "path": "flowers",
+      "defaultWidth": 26
+    },
+    {
+      "id": "id-cards",
+      "label": "id cards",
+      "category": "id-cards",
+      "subCategory": null,
+      "version": 1,
+      "count": 12,
+      "manifest": "id-cards/manifest.json",
+      "path": "id-cards"
+    },
+    {
+      "id": "jk",
+      "label": "JK",
+      "category": "jk",
+      "subCategory": null,
+      "version": 1,
+      "count": 11,
+      "manifest": "jk/manifest.json",
+      "path": "jk",
+      "defaultWidth": 40
+    },
+    {
+      "id": "moons",
+      "label": "moons",
+      "category": "moons",
+      "subCategory": null,
+      "version": 1,
+      "count": 10,
+      "manifest": "moons/manifest.json",
+      "path": "moons"
+    },
+    {
+      "id": "pages",
+      "label": "pages",
+      "category": "pages",
+      "subCategory": null,
+      "version": 1,
+      "count": 12,
+      "manifest": "pages/manifest.json",
+      "path": "pages"
+    },
+    {
+      "id": "scraps",
+      "label": "Scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "version": 1,
+      "count": 20,
+      "manifest": "scraps/manifest.json",
+      "path": "scraps",
+      "defaultWidth": 22
+    },
+    {
+      "id": "songs",
+      "label": "Songs",
+      "category": "songs",
+      "subCategory": null,
+      "version": 1,
+      "count": 15,
+      "manifest": "songs/manifest.json",
+      "path": "songs",
+      "defaultWidth": 34
+    },
+    {
+      "id": "songs-back-frame-songs",
+      "label": "songs back frame songs",
+      "category": "songs-back-frame-songs",
+      "subCategory": null,
+      "version": 1,
+      "count": 13,
+      "manifest": "songs-back-frame-songs/manifest.json",
+      "path": "songs-back-frame-songs"
+    },
+    {
+      "id": "vintage-stamps",
+      "label": "vintage stamps",
+      "category": "vintage-stamps",
+      "subCategory": null,
+      "version": 1,
+      "count": 5,
+      "manifest": "vintage-stamps/manifest.json",
+      "path": "vintage-stamps"
+    }
+  ],
+  "tree": [
+    {
+      "id": "alphabets",
+      "label": "Alphabets",
+      "path": "alphabets",
+      "count": 74,
+      "manifest": "alphabets/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "artists",
+      "label": "artists",
+      "path": "artists",
+      "count": 14,
+      "children": [
+        {
+          "id": "artists/arii",
+          "label": "arii",
+          "path": "artists/arii",
+          "count": 3,
+          "manifest": "artists/arii/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/billie",
+          "label": "billie",
+          "path": "artists/billie",
+          "count": 1,
+          "manifest": "artists/billie/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/bts",
+          "label": "bts",
+          "path": "artists/bts",
+          "count": 3,
+          "manifest": "artists/bts/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/enhypen",
+          "label": "enhypen",
+          "path": "artists/enhypen",
+          "count": 1,
+          "manifest": "artists/enhypen/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/illit",
+          "label": "illit",
+          "path": "artists/illit",
+          "count": 2,
+          "manifest": "artists/illit/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/newjeans",
+          "label": "newjeans",
+          "path": "artists/newjeans",
+          "count": 3,
+          "manifest": "artists/newjeans/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/weekend",
+          "label": "weekend",
+          "path": "artists/weekend",
+          "count": 1,
+          "manifest": "artists/weekend/manifest.json",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "id": "cameras",
+      "label": "Cameras",
+      "path": "cameras",
+      "count": 10,
+      "manifest": "cameras/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "cascets",
+      "label": "cascets",
+      "path": "cascets",
+      "count": 4,
+      "manifest": "cascets/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "cds",
+      "label": "CDs",
+      "path": "cds",
+      "count": 41,
+      "manifest": "cds/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "path": "christmas",
+      "count": 3,
+      "manifest": "christmas/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "coffee",
+      "label": "Coffee",
+      "path": "coffee",
+      "count": 19,
+      "manifest": "coffee/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "digi-cams",
+      "label": "digi cams",
+      "path": "digi-cams",
+      "count": 9,
+      "manifest": "digi-cams/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "flowers",
+      "label": "Flowers",
+      "path": "flowers",
+      "count": 26,
+      "manifest": "flowers/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "id-cards",
+      "label": "id cards",
+      "path": "id-cards",
+      "count": 12,
+      "manifest": "id-cards/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "jk",
+      "label": "JK",
+      "path": "jk",
+      "count": 11,
+      "manifest": "jk/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "moons",
+      "label": "moons",
+      "path": "moons",
+      "count": 10,
+      "manifest": "moons/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "pages",
+      "label": "pages",
+      "path": "pages",
+      "count": 12,
+      "manifest": "pages/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "scraps",
+      "label": "Scraps",
+      "path": "scraps",
+      "count": 20,
+      "manifest": "scraps/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "songs",
+      "label": "Songs",
+      "path": "songs",
+      "count": 15,
+      "manifest": "songs/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "songs-back-frame-songs",
+      "label": "songs back frame songs",
+      "path": "songs-back-frame-songs",
+      "count": 13,
+      "manifest": "songs-back-frame-songs/manifest.json",
+      "version": 1
+    },
+    {
+      "id": "vintage-stamps",
+      "label": "vintage stamps",
+      "path": "vintage-stamps",
+      "count": 5,
+      "manifest": "vintage-stamps/manifest.json",
+      "version": 1
+    }
+  ]
+}

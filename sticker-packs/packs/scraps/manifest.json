@@ -1,0 +1,311 @@
+{
+  "id": "scraps",
+  "label": "Scraps",
+  "category": "scraps",
+  "subCategory": null,
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:22.515712Z",
+  "items": [
+    {
+      "id": "scrap-01",
+      "label": "Scrap 01",
+      "src": "packs/scraps/scrap-01.png",
+      "aspect": "66:70",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "01"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.093834Z"
+    },
+    {
+      "id": "scrap-02",
+      "label": "Scrap 02",
+      "src": "packs/scraps/scrap-02.png",
+      "aspect": "77:74",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "02"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.103592Z"
+    },
+    {
+      "id": "scrap-03",
+      "label": "Scrap 03",
+      "src": "packs/scraps/scrap-03.png",
+      "aspect": "65:76",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "03"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.117878Z"
+    },
+    {
+      "id": "scrap-04",
+      "label": "Scrap 04",
+      "src": "packs/scraps/scrap-04.png",
+      "aspect": "68:73",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "04"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.129498Z"
+    },
+    {
+      "id": "scrap-05",
+      "label": "Scrap 05",
+      "src": "packs/scraps/scrap-05.png",
+      "aspect": "68:62",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "05"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.143553Z"
+    },
+    {
+      "id": "scrap-06",
+      "label": "Scrap 06",
+      "src": "packs/scraps/scrap-06.png",
+      "aspect": "69:65",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "06"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.159282Z"
+    },
+    {
+      "id": "scrap-07",
+      "label": "Scrap 07",
+      "src": "packs/scraps/scrap-07.png",
+      "aspect": "25:174",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "07"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.171100Z"
+    },
+    {
+      "id": "scrap-08",
+      "label": "Scrap 08",
+      "src": "packs/scraps/scrap-08.png",
+      "aspect": "31:176",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "08"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.183731Z"
+    },
+    {
+      "id": "scrap-09",
+      "label": "Scrap 09",
+      "src": "packs/scraps/scrap-09.png",
+      "aspect": "31:174",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "09"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.195464Z"
+    },
+    {
+      "id": "scrap-10",
+      "label": "Scrap 10",
+      "src": "packs/scraps/scrap-10.png",
+      "aspect": "68:57",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "10"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.205374Z"
+    },
+    {
+      "id": "scrap-11",
+      "label": "Scrap 11",
+      "src": "packs/scraps/scrap-11.png",
+      "aspect": "66:56",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "11"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.221125Z"
+    },
+    {
+      "id": "scrap-12",
+      "label": "Scrap 12",
+      "src": "packs/scraps/scrap-12.png",
+      "aspect": "68:58",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "12"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.229598Z"
+    },
+    {
+      "id": "scrap-13",
+      "label": "Scrap 13",
+      "src": "packs/scraps/scrap-13.png",
+      "aspect": "71:59",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "13"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.246268Z"
+    },
+    {
+      "id": "scrap-14",
+      "label": "Scrap 14",
+      "src": "packs/scraps/scrap-14.png",
+      "aspect": "34:101",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "14"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.254456Z"
+    },
+    {
+      "id": "scrap-15",
+      "label": "Scrap 15",
+      "src": "packs/scraps/scrap-15.png",
+      "aspect": "34:52",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "15"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.273720Z"
+    },
+    {
+      "id": "scrap-16",
+      "label": "Scrap 16",
+      "src": "packs/scraps/scrap-16.png",
+      "aspect": "38:57",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "16"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.283749Z"
+    },
+    {
+      "id": "scrap-17",
+      "label": "Scrap 17",
+      "src": "packs/scraps/scrap-17.png",
+      "aspect": "36:53",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "17"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.296221Z"
+    },
+    {
+      "id": "scrap-18",
+      "label": "Scrap 18",
+      "src": "packs/scraps/scrap-18.png",
+      "aspect": "41:53",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "18"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.304598Z"
+    },
+    {
+      "id": "scrap-19",
+      "label": "Scrap 19",
+      "src": "packs/scraps/scrap-19.png",
+      "aspect": "52:26",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "19"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.313835Z"
+    },
+    {
+      "id": "scrap-20",
+      "label": "Scrap 20",
+      "src": "packs/scraps/scrap-20.png",
+      "aspect": "25:23",
+      "packId": "scraps",
+      "category": "scraps",
+      "subCategory": null,
+      "tags": [
+        "scraps",
+        "scrap",
+        "20"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.334835Z"
+    }
+  ],
+  "defaultWidth": 22
+}

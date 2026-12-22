@@ -1,0 +1,1 @@
+.panel { width: min(420px,100%); display: grid; gap: 13px; text-align: center; }.panel h2,.panel p { margin: 0; }.panel div { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }.panel button { border: 0; border-radius: 30px; padding: 9px 14px; background: #e9dfc8; }

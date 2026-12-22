@@ -1,0 +1,77 @@
+{
+  "id": "artists/leeserafimm",
+  "label": "leeserafimm",
+  "category": "artists",
+  "subCategory": "leeserafimm",
+  "version": 1,
+  "updatedAt": "2026-12-22T11:33:59.202354Z",
+  "items": [
+    {
+      "id": "artists-leeserafimm-1049620256927465710",
+      "label": "1049620256927465710",
+      "src": "artists/leeserafimm/1049620256927465710.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "leeserafimm",
+      "tags": [
+        "artists",
+        "leeserafimm",
+        "1049620256927465710"
+      ],
+      "updatedAt": "2026-12-21T19:53:01.753Z",
+      "driveId": "1Wk2T8LbtqjSS3gp8G4C7TkxMy6SRo7dK"
+    },
+    {
+      "id": "artists-leeserafimm-1052575744204671696",
+      "label": "1052575744204671696",
+      "src": "artists/leeserafimm/1052575744204671696.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "leeserafimm",
+      "tags": [
+        "artists",
+        "leeserafimm",
+        "1052575744204671696"
+      ],
+      "updatedAt": "2026-12-21T19:52:19.797Z",
+      "driveId": "11Sdvuny1iL2iMEb7d8wMkU8xKDp1Mf4k"
+    },
+    {
+      "id": "artists-leeserafimm-997969598736071325",
+      "label": "997969598736071325",
+      "src": "artists/leeserafimm/997969598736071325.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "leeserafimm",
+      "tags": [
+        "artists",
+        "leeserafimm",
+        "997969598736071325"
+      ],
+      "updatedAt": "2026-12-21T19:53:26.839Z",
+      "driveId": "1ur-BB_MIBkxkvNRIxlZWhqcujRpnZ-3X"
+    },
+    {
+      "id": "artists-leeserafimm-stickers-for-phone-case-kpop-le-sserafim-sticker",
+      "label": "stickers for phone case kpop LE SSERAFIM STICKER",
+      "src": "artists/leeserafimm/stickers-for-phone-case-kpop-le-sserafim-sticker.webp",
+      "aspect": "385:512",
+      "category": "artists",
+      "subCategory": "leeserafimm",
+      "tags": [
+        "artists",
+        "leeserafimm",
+        "stickers",
+        "for",
+        "phone",
+        "case",
+        "kpop",
+        "le",
+        "sserafim",
+        "sticker"
+      ],
+      "updatedAt": "2026-12-21T19:53:11.098Z",
+      "driveId": "1yr8mHnQwHDJrGRwt71mvaPbrfHyllXqO"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+FLOWERS_MANIFEST.push(...[{"id":"flower-16","label":"Flower 16","src":"assets/flowers/flower-16.png","aspect":"298:296"},
+{"id":"flower-17","label":"Flower 17","src":"assets/flowers/flower-17.png","aspect":"167:365"},
+{"id":"flower-18","label":"Flower 18","src":"assets/flowers/flower-18.png","aspect":"232:295"},
+{"id":"flower-19","label":"Flower 19","src":"assets/flowers/flower-19.png","aspect":"207:374"},
+{"id":"flower-20","label":"Flower 20","src":"assets/flowers/flower-20.png","aspect":"355:315"},
+{"id":"flower-21","label":"Flower 21","src":"assets/flowers/flower-21.png","aspect":"225:322"},
+{"id":"flower-22","label":"Flower 22","src":"assets/flowers/flower-22.png","aspect":"260:290"},
+{"id":"flower-23","label":"Flower 23","src":"assets/flowers/flower-23.png","aspect":"263:320"},
+{"id":"flower-24","label":"Flower 24","src":"assets/flowers/flower-24.png","aspect":"182:315"},
+{"id":"flower-25","label":"Flower 25","src":"assets/flowers/flower-25.png","aspect":"362:235"},
+{"id":"flower-26","label":"Flower 26","src":"assets/flowers/flower-26.png","aspect":"270:310"}]);

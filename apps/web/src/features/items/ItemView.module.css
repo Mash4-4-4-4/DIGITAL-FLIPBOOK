@@ -1,0 +1,194 @@
+.item {
+  position: absolute;
+  translate: -50% -50%;
+  padding: 7px 7px 18px;
+  background: #fff;
+  box-shadow: 0 5px 12px #0003;
+  touch-action: none;
+  cursor: move;
+}
+
+.item > img,
+.item > video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(var(--page-h) * .75);
+  object-fit: cover;
+  -webkit-user-drag: none;
+}
+
+.item > video {
+  cursor: pointer;
+}
+
+.sticker {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.stickerImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  filter: drop-shadow(0 5px 6px #0005);
+}
+
+.cd .stickerImg {
+  aspect-ratio: 1;
+  animation: spin 3s linear infinite paused;
+}
+
+.cd:hover .stickerImg,
+.cd.playing .stickerImg {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hasScreen .stickerImg {
+  position: relative;
+  z-index: 1;
+}
+
+.screen {
+  position: absolute;
+  overflow: hidden;
+  background: #fff;
+}
+
+.screen > img,
+.screen > video {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  display: block;
+}
+
+.pair {
+  position: absolute;
+  left: -4px;
+  bottom: -4px;
+  width: 38%;
+  height: auto;
+  border: 3px solid #fff;
+  box-shadow: 0 3px 6px #0004;
+  z-index: 2;
+}
+
+.track {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  translate: -50%;
+  white-space: nowrap;
+  font: 600 15px Caveat, cursive;
+  pointer-events: none;
+}
+
+.handle {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  z-index: 3;
+  opacity: 0;
+  touch-action: none;
+}
+
+.tl {
+  left: -4px;
+  top: -4px;
+  cursor: nwse-resize;
+}
+
+.tr {
+  right: -4px;
+  top: -4px;
+  cursor: nesw-resize;
+}
+
+.bl {
+  left: -4px;
+  bottom: -4px;
+  cursor: nesw-resize;
+}
+
+.br {
+  right: -4px;
+  bottom: -4px;
+  cursor: nwse-resize;
+}
+
+.play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  border: 0;
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  background: #0008;
+  color: white;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: opacity .2s ease;
+}
+
+.playing .play {
+  opacity: 0;
+}
+
+.sticky,
+.tag {
+  position: absolute;
+  border: 0;
+  background: #ffe9a8;
+  font: 600 16px/1.1 Caveat, cursive;
+  box-shadow: 0 3px 6px #0003;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.sticky {
+  right: 18px;
+  bottom: -6px;
+  max-width: 80%;
+  padding: 3px 8px;
+  border-radius: 2px;
+  rotate: -3deg;
+  text-align: left;
+}
+
+.sticky span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.tag {
+  right: -6px;
+  bottom: -4px;
+  padding: 2px 12px;
+  border-radius: 2px;
+  rotate: -5deg;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd .stickerImg {
+    animation: none;
+  }
+}

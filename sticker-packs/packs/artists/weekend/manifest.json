@@ -1,0 +1,26 @@
+{
+  "id": "artists/weekend",
+  "label": "weekend",
+  "category": "artists",
+  "subCategory": "weekend",
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.750270Z",
+  "items": [
+    {
+      "id": "artists-weekend-1031887333367831107",
+      "packId": "artists/weekend",
+      "label": "1031887333367831107",
+      "src": "packs/artists/weekend/1031887333367831107.webp",
+      "aspect": "347:482",
+      "category": "artists",
+      "subCategory": "weekend",
+      "tags": [
+        "artists",
+        "weekend",
+        "1031887333367831107"
+      ],
+      "updatedAt": "2026-12-21T19:51:30.286Z",
+      "driveId": "134cXsvCiZb8E_E1pTDznNAmqOyTE4LBI"
+    }
+  ]
+}

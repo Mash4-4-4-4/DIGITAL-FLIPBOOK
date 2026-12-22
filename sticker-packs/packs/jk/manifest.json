@@ -1,0 +1,165 @@
+{
+  "id": "jk",
+  "label": "JK",
+  "category": "jk",
+  "subCategory": null,
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:22.167600Z",
+  "items": [
+    {
+      "id": "jk-01",
+      "label": "JK 01",
+      "src": "packs/jk/jk-01.png",
+      "aspect": "204:293",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "01"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.942064Z"
+    },
+    {
+      "id": "jk-02",
+      "label": "JK 02",
+      "src": "packs/jk/jk-02.png",
+      "aspect": "150:242",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "02"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.956556Z"
+    },
+    {
+      "id": "jk-03",
+      "label": "JK 03",
+      "src": "packs/jk/jk-03.png",
+      "aspect": "110:211",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "03"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.963929Z"
+    },
+    {
+      "id": "jk-04",
+      "label": "JK 04",
+      "src": "packs/jk/jk-04.png",
+      "aspect": "262:345",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "04"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.973684Z"
+    },
+    {
+      "id": "jk-05",
+      "label": "JK 05",
+      "src": "packs/jk/jk-05.png",
+      "aspect": "167:249",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "05"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.991576Z"
+    },
+    {
+      "id": "jk-06",
+      "label": "JK 06",
+      "src": "packs/jk/jk-06.png",
+      "aspect": "133:178",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "06"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.007157Z"
+    },
+    {
+      "id": "jk-07",
+      "label": "JK 07",
+      "src": "packs/jk/jk-07.png",
+      "aspect": "117:156",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "07"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.019465Z"
+    },
+    {
+      "id": "jk-08",
+      "label": "JK 08",
+      "src": "packs/jk/jk-08.png",
+      "aspect": "234:422",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "08"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.033978Z"
+    },
+    {
+      "id": "jk-09",
+      "label": "JK 09",
+      "src": "packs/jk/jk-09.png",
+      "aspect": "170:227",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "09"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.046094Z"
+    },
+    {
+      "id": "jk-10",
+      "label": "JK 10",
+      "src": "packs/jk/jk-10.png",
+      "aspect": "293:555",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "10"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.055601Z"
+    },
+    {
+      "id": "jk-11",
+      "label": "JK 11",
+      "src": "packs/jk/jk-11.png",
+      "aspect": "102:188",
+      "packId": "jk",
+      "category": "jk",
+      "subCategory": null,
+      "tags": [
+        "jk",
+        "11"
+      ],
+      "updatedAt": "2026-12-22T09:55:17.063648Z"
+    }
+  ],
+  "defaultWidth": 40
+}

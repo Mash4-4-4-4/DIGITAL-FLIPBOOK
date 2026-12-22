@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&display=swap');
+:root { font-family: 'Instrument Serif', Georgia, serif; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100svh; }
+button { font: inherit; }

@@ -1,0 +1,68 @@
+{
+  "id": "artists/newjeans",
+  "label": "newjeans",
+  "category": "artists",
+  "subCategory": "newjeans",
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.731297Z",
+  "items": [
+    {
+      "id": "artists-newjeans-new-jeans-stickers",
+      "packId": "artists/newjeans",
+      "label": "New jeans stickers",
+      "src": "packs/artists/newjeans/new-jeans-stickers.webp",
+      "aspect": "300:172",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "new",
+        "jeans",
+        "stickers"
+      ],
+      "updatedAt": "2026-12-21T19:57:57.378Z",
+      "driveId": "1giFkUsjwfMk8P8sKq_mKfXfOfG3ADVvM"
+    },
+    {
+      "id": "artists-newjeans-newjeans-get-up-album-bunny-beach-bag-honey-ver-stickers",
+      "packId": "artists/newjeans",
+      "label": "NewJeans ‘Get Up’ Album Bunny Beach Bag Honey ver Stickers",
+      "src": "packs/artists/newjeans/newjeans-get-up-album-bunny-beach-bag-honey-ver-stickers.webp",
+      "aspect": "339:496",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "get",
+        "up",
+        "album",
+        "bunny",
+        "beach",
+        "bag",
+        "honey",
+        "ver",
+        "stickers"
+      ],
+      "updatedAt": "2026-12-21T19:57:48.502Z",
+      "driveId": "1nmIJQs2gRL_AL-Q0KttURc_qJ1Wv663K"
+    },
+    {
+      "id": "artists-newjeans-newjeans-sticker",
+      "packId": "artists/newjeans",
+      "label": "Newjeans Sticker",
+      "src": "packs/artists/newjeans/newjeans-sticker.webp",
+      "aspect": "489:482",
+      "category": "artists",
+      "subCategory": "newjeans",
+      "tags": [
+        "artists",
+        "newjeans",
+        "sticker"
+      ],
+      "updatedAt": "2026-12-21T19:58:25.482Z",
+      "driveId": "1HzYwcCgGYeVhIpmevhXi0zSBTdC9ux2m"
+    }
+  ]
+}

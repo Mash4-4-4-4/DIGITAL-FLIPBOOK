@@ -1,0 +1,52 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: block;
+  text-align: left;
+}
+
+.swatches {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.swatches button {
+  width: 44px;
+  height: 44px;
+  border: 3px solid white;
+  border-radius: 50%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.colorRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fileBtn {
+  display: inline-block;
+  border-radius: 25px;
+  padding: 9px 15px;
+  background: #e9dfc8;
+  color: var(--ink);
+  cursor: pointer;
+}
+

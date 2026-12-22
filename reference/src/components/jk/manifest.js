@@ -1,0 +1,11 @@
+const JK_MANIFEST=[{"id":"jk-01","label":"JK 01","src":"assets/jk/jk-01.png","aspect":"204:293"},
+{"id":"jk-02","label":"JK 02","src":"assets/jk/jk-02.png","aspect":"150:242"},
+{"id":"jk-03","label":"JK 03","src":"assets/jk/jk-03.png","aspect":"110:211"},
+{"id":"jk-04","label":"JK 04","src":"assets/jk/jk-04.png","aspect":"262:345"},
+{"id":"jk-05","label":"JK 05","src":"assets/jk/jk-05.png","aspect":"167:249"},
+{"id":"jk-06","label":"JK 06","src":"assets/jk/jk-06.png","aspect":"133:178"},
+{"id":"jk-07","label":"JK 07","src":"assets/jk/jk-07.png","aspect":"117:156"},
+{"id":"jk-08","label":"JK 08","src":"assets/jk/jk-08.png","aspect":"234:422"},
+{"id":"jk-09","label":"JK 09","src":"assets/jk/jk-09.png","aspect":"170:227"},
+{"id":"jk-10","label":"JK 10","src":"assets/jk/jk-10.png","aspect":"293:555"},
+{"id":"jk-11","label":"JK 11","src":"assets/jk/jk-11.png","aspect":"102:188"}];

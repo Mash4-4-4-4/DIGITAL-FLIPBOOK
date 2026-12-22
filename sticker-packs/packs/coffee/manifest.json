@@ -1,0 +1,296 @@
+{
+  "id": "coffee",
+  "label": "Coffee",
+  "category": "coffee",
+  "subCategory": null,
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.834443Z",
+  "items": [
+    {
+      "id": "cof-01",
+      "label": "Coffee 01",
+      "src": "packs/coffee/cof-01.png",
+      "aspect": "154:236",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "01"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.288042Z"
+    },
+    {
+      "id": "cof-02",
+      "label": "Coffee 02",
+      "src": "packs/coffee/cof-02.png",
+      "aspect": "152:224",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "02"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.304618Z"
+    },
+    {
+      "id": "cof-03",
+      "label": "Coffee 03",
+      "src": "packs/coffee/cof-03.png",
+      "aspect": "154:212",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "03"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.317199Z"
+    },
+    {
+      "id": "cof-04",
+      "label": "Coffee 04",
+      "src": "packs/coffee/cof-04.png",
+      "aspect": "147:225",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "04"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.329720Z"
+    },
+    {
+      "id": "cof-05",
+      "label": "Coffee 05",
+      "src": "packs/coffee/cof-05.png",
+      "aspect": "152:274",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "05"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.337878Z"
+    },
+    {
+      "id": "cof-06",
+      "label": "Coffee 06",
+      "src": "packs/coffee/cof-06.png",
+      "aspect": "150:264",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "06"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.349595Z"
+    },
+    {
+      "id": "cof-07",
+      "label": "Coffee 07",
+      "src": "packs/coffee/cof-07.png",
+      "aspect": "159:246",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "07"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.361868Z"
+    },
+    {
+      "id": "cof-08",
+      "label": "Coffee 08",
+      "src": "packs/coffee/cof-08.png",
+      "aspect": "146:177",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "08"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.383668Z"
+    },
+    {
+      "id": "cof-09",
+      "label": "Coffee 09",
+      "src": "packs/coffee/cof-09.png",
+      "aspect": "174:171",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "09"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.395655Z"
+    },
+    {
+      "id": "cof-10",
+      "label": "Coffee 10",
+      "src": "packs/coffee/cof-10.png",
+      "aspect": "143:202",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "10"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.411676Z"
+    },
+    {
+      "id": "cof-11",
+      "label": "Coffee 11",
+      "src": "packs/coffee/cof-11.png",
+      "aspect": "145:209",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "11"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.423750Z"
+    },
+    {
+      "id": "cof-12",
+      "label": "Coffee 12",
+      "src": "packs/coffee/cof-12.png",
+      "aspect": "178:178",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "12"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.438022Z"
+    },
+    {
+      "id": "cof-13",
+      "label": "Coffee 13",
+      "src": "packs/coffee/cof-13.png",
+      "aspect": "167:229",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "13"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.458448Z"
+    },
+    {
+      "id": "cof-14",
+      "label": "Coffee 14",
+      "src": "packs/coffee/cof-14.png",
+      "aspect": "185:181",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "14"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.471365Z"
+    },
+    {
+      "id": "cof-15",
+      "label": "Coffee 15",
+      "src": "packs/coffee/cof-15.png",
+      "aspect": "172:166",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "15"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.483869Z"
+    },
+    {
+      "id": "cof-16",
+      "label": "Coffee 16",
+      "src": "packs/coffee/cof-16.png",
+      "aspect": "151:209",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "16"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.496298Z"
+    },
+    {
+      "id": "cof-17",
+      "label": "Coffee 17",
+      "src": "packs/coffee/cof-17.png",
+      "aspect": "149:202",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "17"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.508175Z"
+    },
+    {
+      "id": "cof-18",
+      "label": "Coffee 18",
+      "src": "packs/coffee/cof-18.png",
+      "aspect": "102:218",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "18"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.519227Z"
+    },
+    {
+      "id": "cof-19",
+      "label": "Coffee 19",
+      "src": "packs/coffee/cof-19.png",
+      "aspect": "95:214",
+      "packId": "coffee",
+      "category": "coffee",
+      "subCategory": null,
+      "tags": [
+        "coffee",
+        "cof",
+        "19"
+      ],
+      "updatedAt": "2026-12-22T09:55:16.535917Z"
+    }
+  ],
+  "defaultWidth": 22
+}

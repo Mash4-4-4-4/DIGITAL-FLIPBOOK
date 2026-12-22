@@ -1,0 +1,87 @@
+{
+  "id": "artists/illit",
+  "label": "illit",
+  "category": "artists",
+  "subCategory": "illit",
+  "version": 1,
+  "updatedAt": "2026-12-22T11:33:59.124983Z",
+  "items": [
+    {
+      "id": "artists-illit-995647430144513616",
+      "label": "995647430144513616",
+      "src": "artists/illit/995647430144513616.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "illit",
+      "tags": [
+        "artists",
+        "illit",
+        "995647430144513616"
+      ],
+      "updatedAt": "2026-12-21T19:55:19.286Z",
+      "driveId": "1LvI_ydqZ0COOq9gWoUuLKpJICkPnaeqK"
+    },
+    {
+      "id": "artists-illit-illit-1ismhq",
+      "label": "ILLIT✿♫✿",
+      "src": "artists/illit/illit-1ismhq.webp",
+      "aspect": "387:512",
+      "category": "artists",
+      "subCategory": "illit",
+      "tags": [
+        "artists",
+        "illit",
+        "1ismhq"
+      ],
+      "updatedAt": "2026-12-21T19:56:02.167Z",
+      "driveId": "1IsmHqwbQRJ2hQ1dBCI0LW95aHboI4Ubp"
+    },
+    {
+      "id": "artists-illit-illit-fanmade",
+      "label": "illit ロゴ Fanmade",
+      "src": "artists/illit/illit-fanmade.webp",
+      "aspect": "364:512",
+      "category": "artists",
+      "subCategory": "illit",
+      "tags": [
+        "artists",
+        "illit",
+        "fanmade"
+      ],
+      "updatedAt": "2026-12-21T19:55:29.960Z",
+      "driveId": "1H1IiSUxDMJn5XN0nVYg72hEwtTa18hwT"
+    },
+    {
+      "id": "artists-illit-illit",
+      "label": "ILLIT",
+      "src": "artists/illit/illit.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "illit",
+      "tags": [
+        "artists",
+        "illit"
+      ],
+      "updatedAt": "2026-12-21T19:56:09.947Z",
+      "driveId": "1it_uAfQ045PisyILvUVmCDLKbfEvRTul"
+    },
+    {
+      "id": "artists-illit-not-my-name-my-scan",
+      "label": "not my name (my scan)",
+      "src": "artists/illit/not-my-name-my-scan.webp",
+      "aspect": "388:512",
+      "category": "artists",
+      "subCategory": "illit",
+      "tags": [
+        "artists",
+        "illit",
+        "not",
+        "my",
+        "name",
+        "scan"
+      ],
+      "updatedAt": "2026-12-21T19:56:52.572Z",
+      "driveId": "1w-vvfxWSPtZ-4xVy954uesg2VGtAvAbz"
+    }
+  ]
+}

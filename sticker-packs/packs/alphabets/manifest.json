@@ -1,0 +1,1121 @@
+{
+  "id": "alphabets",
+  "label": "Alphabets",
+  "category": "alphabets",
+  "subCategory": null,
+  "version": 1,
+  "updatedAt": "2026-12-22T12:11:21.517201Z",
+  "items": [
+    {
+      "id": "abc-01",
+      "label": "Letter 01",
+      "src": "packs/alphabets/abc-01.png",
+      "aspect": "113:106",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "01"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.930718Z"
+    },
+    {
+      "id": "abc-02",
+      "label": "Letter 02",
+      "src": "packs/alphabets/abc-02.png",
+      "aspect": "79:128",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "02"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.941445Z"
+    },
+    {
+      "id": "abc-03",
+      "label": "Letter 03",
+      "src": "packs/alphabets/abc-03.png",
+      "aspect": "73:108",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "03"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.947296Z"
+    },
+    {
+      "id": "abc-04",
+      "label": "Letter 04",
+      "src": "packs/alphabets/abc-04.png",
+      "aspect": "65:107",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "04"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.954814Z"
+    },
+    {
+      "id": "abc-05",
+      "label": "Letter 05",
+      "src": "packs/alphabets/abc-05.png",
+      "aspect": "90:101",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "05"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.963613Z"
+    },
+    {
+      "id": "abc-06",
+      "label": "Letter 06",
+      "src": "packs/alphabets/abc-06.png",
+      "aspect": "103:101",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "06"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.973842Z"
+    },
+    {
+      "id": "abc-07",
+      "label": "Letter 07",
+      "src": "packs/alphabets/abc-07.png",
+      "aspect": "92:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "07"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.987627Z"
+    },
+    {
+      "id": "abc-08",
+      "label": "Letter 08",
+      "src": "packs/alphabets/abc-08.png",
+      "aspect": "93:148",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "08"
+      ],
+      "updatedAt": "2026-12-22T09:55:14.996443Z"
+    },
+    {
+      "id": "abc-09",
+      "label": "Letter 09",
+      "src": "packs/alphabets/abc-09.png",
+      "aspect": "81:110",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "09"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.004789Z"
+    },
+    {
+      "id": "abc-10",
+      "label": "Letter 10",
+      "src": "packs/alphabets/abc-10.png",
+      "aspect": "97:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "10"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.014076Z"
+    },
+    {
+      "id": "abc-11",
+      "label": "Letter 11",
+      "src": "packs/alphabets/abc-11.png",
+      "aspect": "112:102",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "11"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.021918Z"
+    },
+    {
+      "id": "abc-12",
+      "label": "Letter 12",
+      "src": "packs/alphabets/abc-12.png",
+      "aspect": "101:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "12"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.030219Z"
+    },
+    {
+      "id": "abc-13",
+      "label": "Letter 13",
+      "src": "packs/alphabets/abc-13.png",
+      "aspect": "85:86",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "13"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.038091Z"
+    },
+    {
+      "id": "abc-14",
+      "label": "Letter 14",
+      "src": "packs/alphabets/abc-14.png",
+      "aspect": "66:72",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "14"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.046402Z"
+    },
+    {
+      "id": "abc-15",
+      "label": "Letter 15",
+      "src": "packs/alphabets/abc-15.png",
+      "aspect": "90:69",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "15"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.054654Z"
+    },
+    {
+      "id": "abc-16",
+      "label": "Letter 16",
+      "src": "packs/alphabets/abc-16.png",
+      "aspect": "73:112",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "16"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.063800Z"
+    },
+    {
+      "id": "abc-17",
+      "label": "Letter 17",
+      "src": "packs/alphabets/abc-17.png",
+      "aspect": "90:89",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "17"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.063800Z"
+    },
+    {
+      "id": "abc-18",
+      "label": "Letter 18",
+      "src": "packs/alphabets/abc-18.png",
+      "aspect": "79:76",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "18"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.079751Z"
+    },
+    {
+      "id": "abc-19",
+      "label": "Letter 19",
+      "src": "packs/alphabets/abc-19.png",
+      "aspect": "83:106",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "19"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.087993Z"
+    },
+    {
+      "id": "abc-20",
+      "label": "Letter 20",
+      "src": "packs/alphabets/abc-20.png",
+      "aspect": "87:121",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "20"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.096343Z"
+    },
+    {
+      "id": "abc-21",
+      "label": "Letter 21",
+      "src": "packs/alphabets/abc-21.png",
+      "aspect": "113:114",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "21"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.103947Z"
+    },
+    {
+      "id": "abc-22",
+      "label": "Letter 22",
+      "src": "packs/alphabets/abc-22.png",
+      "aspect": "105:74",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "22"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.115965Z"
+    },
+    {
+      "id": "abc-23",
+      "label": "Letter 23",
+      "src": "packs/alphabets/abc-23.png",
+      "aspect": "85:113",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "23"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.123744Z"
+    },
+    {
+      "id": "abc-24",
+      "label": "Letter 24",
+      "src": "packs/alphabets/abc-24.png",
+      "aspect": "88:107",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "24"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.133991Z"
+    },
+    {
+      "id": "abc-25",
+      "label": "Letter 25",
+      "src": "packs/alphabets/abc-25.png",
+      "aspect": "80:128",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "25"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.137724Z"
+    },
+    {
+      "id": "abc-26",
+      "label": "Letter 26",
+      "src": "packs/alphabets/abc-26.png",
+      "aspect": "101:100",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "26"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.143995Z"
+    },
+    {
+      "id": "abc-27",
+      "label": "Letter 27",
+      "src": "packs/alphabets/abc-27.png",
+      "aspect": "94:116",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "27"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.159359Z"
+    },
+    {
+      "id": "abc-28",
+      "label": "Letter 28",
+      "src": "packs/alphabets/abc-28.png",
+      "aspect": "94:111",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "28"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.171645Z"
+    },
+    {
+      "id": "abc-29",
+      "label": "Letter 29",
+      "src": "packs/alphabets/abc-29.png",
+      "aspect": "81:79",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "29"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.179684Z"
+    },
+    {
+      "id": "abc-30",
+      "label": "Letter 30",
+      "src": "packs/alphabets/abc-30.png",
+      "aspect": "73:120",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "30"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.187449Z"
+    },
+    {
+      "id": "abc-31",
+      "label": "Letter 31",
+      "src": "packs/alphabets/abc-31.png",
+      "aspect": "64:125",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "31"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.196058Z"
+    },
+    {
+      "id": "abc-32",
+      "label": "Letter 32",
+      "src": "packs/alphabets/abc-32.png",
+      "aspect": "112:113",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "32"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.204764Z"
+    },
+    {
+      "id": "abc-33",
+      "label": "Letter 33",
+      "src": "packs/alphabets/abc-33.png",
+      "aspect": "88:117",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "33"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.213726Z"
+    },
+    {
+      "id": "abc-34",
+      "label": "Letter 34",
+      "src": "packs/alphabets/abc-34.png",
+      "aspect": "94:128",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "34"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.221393Z"
+    },
+    {
+      "id": "abc-35",
+      "label": "Letter 35",
+      "src": "packs/alphabets/abc-35.png",
+      "aspect": "95:127",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "35"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.227205Z"
+    },
+    {
+      "id": "abc-36",
+      "label": "Letter 36",
+      "src": "packs/alphabets/abc-36.png",
+      "aspect": "69:94",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "36"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.238052Z"
+    },
+    {
+      "id": "abc-37",
+      "label": "Letter 37",
+      "src": "packs/alphabets/abc-37.png",
+      "aspect": "119:109",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "37"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.246916Z"
+    },
+    {
+      "id": "abc-38",
+      "label": "Letter 38",
+      "src": "packs/alphabets/abc-38.png",
+      "aspect": "91:129",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "38"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.254695Z"
+    },
+    {
+      "id": "abc-39",
+      "label": "Letter 39",
+      "src": "packs/alphabets/abc-39.png",
+      "aspect": "82:97",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "39"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.265867Z"
+    },
+    {
+      "id": "abc-40",
+      "label": "Letter 40",
+      "src": "packs/alphabets/abc-40.png",
+      "aspect": "89:96",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "40"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.273788Z"
+    },
+    {
+      "id": "abc-41",
+      "label": "Letter 41",
+      "src": "packs/alphabets/abc-41.png",
+      "aspect": "88:111",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "41"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.283690Z"
+    },
+    {
+      "id": "abc-42",
+      "label": "Letter 42",
+      "src": "packs/alphabets/abc-42.png",
+      "aspect": "78:107",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "42"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.293859Z"
+    },
+    {
+      "id": "abc-43",
+      "label": "Letter 43",
+      "src": "packs/alphabets/abc-43.png",
+      "aspect": "79:86",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "43"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.298966Z"
+    },
+    {
+      "id": "abc-44",
+      "label": "Letter 44",
+      "src": "packs/alphabets/abc-44.png",
+      "aspect": "84:79",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "44"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.304586Z"
+    },
+    {
+      "id": "abc-45",
+      "label": "Letter 45",
+      "src": "packs/alphabets/abc-45.png",
+      "aspect": "111:88",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "45"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.315958Z"
+    },
+    {
+      "id": "abc-46",
+      "label": "Letter 46",
+      "src": "packs/alphabets/abc-46.png",
+      "aspect": "107:92",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "46"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.323590Z"
+    },
+    {
+      "id": "abc-47",
+      "label": "Letter 47",
+      "src": "packs/alphabets/abc-47.png",
+      "aspect": "87:79",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "47"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.335754Z"
+    },
+    {
+      "id": "abc-48",
+      "label": "Letter 48",
+      "src": "packs/alphabets/abc-48.png",
+      "aspect": "81:94",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "48"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.343842Z"
+    },
+    {
+      "id": "abc-49",
+      "label": "Letter 49",
+      "src": "packs/alphabets/abc-49.png",
+      "aspect": "94:90",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "49"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.353830Z"
+    },
+    {
+      "id": "abc-50",
+      "label": "Letter 50",
+      "src": "packs/alphabets/abc-50.png",
+      "aspect": "81:87",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "50"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.359277Z"
+    },
+    {
+      "id": "abc-51",
+      "label": "Letter 51",
+      "src": "packs/alphabets/abc-51.png",
+      "aspect": "75:80",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "51"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.373536Z"
+    },
+    {
+      "id": "abc-52",
+      "label": "Letter 52",
+      "src": "packs/alphabets/abc-52.png",
+      "aspect": "77:102",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "52"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.379642Z"
+    },
+    {
+      "id": "abc-53",
+      "label": "Letter 53",
+      "src": "packs/alphabets/abc-53.png",
+      "aspect": "88:103",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "53"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.390573Z"
+    },
+    {
+      "id": "abc-54",
+      "label": "Letter 54",
+      "src": "packs/alphabets/abc-54.png",
+      "aspect": "115:111",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "54"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.398992Z"
+    },
+    {
+      "id": "abc-55",
+      "label": "Letter 55",
+      "src": "packs/alphabets/abc-55.png",
+      "aspect": "71:117",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "55"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.403522Z"
+    },
+    {
+      "id": "abc-56",
+      "label": "Letter 56",
+      "src": "packs/alphabets/abc-56.png",
+      "aspect": "82:104",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "56"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.423664Z"
+    },
+    {
+      "id": "abc-57",
+      "label": "Letter 57",
+      "src": "packs/alphabets/abc-57.png",
+      "aspect": "90:110",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "57"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.433753Z"
+    },
+    {
+      "id": "abc-58",
+      "label": "Letter 58",
+      "src": "packs/alphabets/abc-58.png",
+      "aspect": "97:115",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "58"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.443773Z"
+    },
+    {
+      "id": "abc-59",
+      "label": "Letter 59",
+      "src": "packs/alphabets/abc-59.png",
+      "aspect": "62:67",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "59"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.454875Z"
+    },
+    {
+      "id": "abc-60",
+      "label": "Letter 60",
+      "src": "packs/alphabets/abc-60.png",
+      "aspect": "77:85",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "60"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.466511Z"
+    },
+    {
+      "id": "abc-61",
+      "label": "Letter 61",
+      "src": "packs/alphabets/abc-61.png",
+      "aspect": "89:121",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "61"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.476035Z"
+    },
+    {
+      "id": "abc-62",
+      "label": "Letter 62",
+      "src": "packs/alphabets/abc-62.png",
+      "aspect": "87:103",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "62"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.487131Z"
+    },
+    {
+      "id": "abc-63",
+      "label": "Letter 63",
+      "src": "packs/alphabets/abc-63.png",
+      "aspect": "123:132",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "63"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.497325Z"
+    },
+    {
+      "id": "abc-64",
+      "label": "Letter 64",
+      "src": "packs/alphabets/abc-64.png",
+      "aspect": "95:111",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "64"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.504763Z"
+    },
+    {
+      "id": "abc-65",
+      "label": "Letter 65",
+      "src": "packs/alphabets/abc-65.png",
+      "aspect": "98:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "65"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.513562Z"
+    },
+    {
+      "id": "abc-66",
+      "label": "Letter 66",
+      "src": "packs/alphabets/abc-66.png",
+      "aspect": "76:95",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "66"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.527658Z"
+    },
+    {
+      "id": "abc-67",
+      "label": "Letter 67",
+      "src": "packs/alphabets/abc-67.png",
+      "aspect": "82:88",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "67"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.538775Z"
+    },
+    {
+      "id": "abc-68",
+      "label": "Letter 68",
+      "src": "packs/alphabets/abc-68.png",
+      "aspect": "92:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "68"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.546296Z"
+    },
+    {
+      "id": "abc-69",
+      "label": "Letter 69",
+      "src": "packs/alphabets/abc-69.png",
+      "aspect": "76:101",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "69"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.554635Z"
+    },
+    {
+      "id": "abc-70",
+      "label": "Letter 70",
+      "src": "packs/alphabets/abc-70.png",
+      "aspect": "84:127",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "70"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.569509Z"
+    },
+    {
+      "id": "abc-71",
+      "label": "Letter 71",
+      "src": "packs/alphabets/abc-71.png",
+      "aspect": "84:101",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "71"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.583852Z"
+    },
+    {
+      "id": "abc-72",
+      "label": "Letter 72",
+      "src": "packs/alphabets/abc-72.png",
+      "aspect": "81:89",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "72"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.593680Z"
+    },
+    {
+      "id": "abc-73",
+      "label": "Letter 73",
+      "src": "packs/alphabets/abc-73.png",
+      "aspect": "58:109",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "73"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.603735Z"
+    },
+    {
+      "id": "abc-74",
+      "label": "Letter 74",
+      "src": "packs/alphabets/abc-74.png",
+      "aspect": "99:98",
+      "packId": "alphabets",
+      "category": "alphabets",
+      "subCategory": null,
+      "tags": [
+        "alphabets",
+        "abc",
+        "74"
+      ],
+      "updatedAt": "2026-12-22T09:55:15.611718Z"
+    }
+  ],
+  "defaultWidth": 14
+}

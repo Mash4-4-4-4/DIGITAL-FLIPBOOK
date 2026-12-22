@@ -1,0 +1,62 @@
+{
+  "id": "artists/arii",
+  "label": "arii",
+  "category": "artists",
+  "subCategory": "arii",
+  "version": 1,
+  "updatedAt": "2026-12-22T11:33:58.956123Z",
+  "items": [
+    {
+      "id": "artists-arii-1105563408550843724",
+      "label": "1105563408550843724",
+      "src": "artists/arii/1105563408550843724.webp",
+      "aspect": "288:512",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "1105563408550843724"
+      ],
+      "updatedAt": "2026-12-21T19:48:37.101Z",
+      "driveId": "17C1RoU6Z-zrUOtLBFrD2LpZ6slHeuhqS"
+    },
+    {
+      "id": "artists-arii-ariana-grande-portadas",
+      "label": "Ariana Grande Portadas",
+      "src": "artists/arii/ariana-grande-portadas.webp",
+      "aspect": "512:512",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "ariana",
+        "grande",
+        "portadas"
+      ],
+      "updatedAt": "2026-12-21T19:49:15.580Z",
+      "driveId": "1CZ7hvshMBSJ4bpao55mi4YFRbjlVLljc"
+    },
+    {
+      "id": "artists-arii-ariana-grande-stickers-black-n-white",
+      "label": "Ariana Grande Stickers (Black n' White)",
+      "src": "artists/arii/ariana-grande-stickers-black-n-white.webp",
+      "aspect": "384:512",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "ariana",
+        "grande",
+        "stickers",
+        "black",
+        "n",
+        "white"
+      ],
+      "updatedAt": "2026-12-21T19:47:56.717Z",
+      "driveId": "1Yb3sp1LhoZViO1FmwIBL2cwP-bOgk7lf"
+    }
+  ]
+}

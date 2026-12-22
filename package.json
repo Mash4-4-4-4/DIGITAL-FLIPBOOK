@@ -1,0 +1,5 @@
+{
+  "name": "scrapbook", "private": true, "version": "1.0.0",
+  "workspaces": ["apps/web", "apps/api", "packages/shared"],
+  "scripts": { "dev": "npm run dev --workspace @scrapbook/web", "build": "npm run build --workspace @scrapbook/web", "typecheck": "npm run typecheck --workspace @scrapbook/shared && npm run typecheck --workspace @scrapbook/web && npm run build --workspace @scrapbook/api", "test": "vitest run", "test:e2e": "playwright test" }
+}

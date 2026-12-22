@@ -1,0 +1,10 @@
+const CAMERAS_MANIFEST=[{"id":"cam-01","label":"Camera 01","src":"assets/cameras/cam-01.png","aspect":"178:107","screen":[19.1,29.91,50.56,58.88]},
+{"id":"cam-02","label":"Camera 02","src":"assets/cameras/cam-02.png","aspect":"181:104","screen":[12.71,26.92,43.09,58.65]},
+{"id":"cam-03","label":"Camera 03","src":"assets/cameras/cam-03.png","aspect":"174:105","screen":[24.71,20.0,49.43,63.81]},
+{"id":"cam-04","label":"Camera 04","src":"assets/cameras/cam-04.png","aspect":"182:109","screen":[20.33,25.69,47.25,59.63]},
+{"id":"cam-05","label":"Camera 05","src":"assets/cameras/cam-05.png","aspect":"185:103","screen":[23.78,30.1,48.11,58.25]},
+{"id":"cam-06","label":"Camera 06","src":"assets/cameras/cam-06.png","aspect":"175:98","screen":[9.71,26.53,45.71,61.22]},
+{"id":"cam-07","label":"Camera 07","src":"assets/cameras/cam-07.png","aspect":"187:106","screen":[25.13,25.47,44.92,59.43]},
+{"id":"cam-08","label":"Camera 08","src":"assets/cameras/cam-08.png","aspect":"162:108","screen":[14.2,25.93,55.56,60.19]},
+{"id":"cam-09","label":"Camera 09","src":"assets/cameras/cam-09.png","aspect":"176:115","screen":[15.91,24.35,56.25,59.13]},
+{"id":"cam-10","label":"Camera 10","src":"assets/cameras/cam-10.png","aspect":"185:108","screen":[12.43,27.78,43.78,59.26]}];

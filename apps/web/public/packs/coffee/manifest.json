@@ -1,0 +1,141 @@
+{
+  "id": "coffee",
+  "label": "Coffee",
+  "version": 1,
+  "defaultWidth": 22,
+  "items": [
+    {
+      "id": "cof-01",
+      "label": "Coffee 01",
+      "src": "packs/coffee/cof-01.png",
+      "aspect": "154:236",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-02",
+      "label": "Coffee 02",
+      "src": "packs/coffee/cof-02.png",
+      "aspect": "152:224",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-03",
+      "label": "Coffee 03",
+      "src": "packs/coffee/cof-03.png",
+      "aspect": "154:212",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-04",
+      "label": "Coffee 04",
+      "src": "packs/coffee/cof-04.png",
+      "aspect": "147:225",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-05",
+      "label": "Coffee 05",
+      "src": "packs/coffee/cof-05.png",
+      "aspect": "152:274",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-06",
+      "label": "Coffee 06",
+      "src": "packs/coffee/cof-06.png",
+      "aspect": "150:264",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-07",
+      "label": "Coffee 07",
+      "src": "packs/coffee/cof-07.png",
+      "aspect": "159:246",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-08",
+      "label": "Coffee 08",
+      "src": "packs/coffee/cof-08.png",
+      "aspect": "146:177",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-09",
+      "label": "Coffee 09",
+      "src": "packs/coffee/cof-09.png",
+      "aspect": "174:171",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-10",
+      "label": "Coffee 10",
+      "src": "packs/coffee/cof-10.png",
+      "aspect": "143:202",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-11",
+      "label": "Coffee 11",
+      "src": "packs/coffee/cof-11.png",
+      "aspect": "145:209",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-12",
+      "label": "Coffee 12",
+      "src": "packs/coffee/cof-12.png",
+      "aspect": "178:178",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-13",
+      "label": "Coffee 13",
+      "src": "packs/coffee/cof-13.png",
+      "aspect": "167:229",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-14",
+      "label": "Coffee 14",
+      "src": "packs/coffee/cof-14.png",
+      "aspect": "185:181",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-15",
+      "label": "Coffee 15",
+      "src": "packs/coffee/cof-15.png",
+      "aspect": "172:166",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-16",
+      "label": "Coffee 16",
+      "src": "packs/coffee/cof-16.png",
+      "aspect": "151:209",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-17",
+      "label": "Coffee 17",
+      "src": "packs/coffee/cof-17.png",
+      "aspect": "149:202",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-18",
+      "label": "Coffee 18",
+      "src": "packs/coffee/cof-18.png",
+      "aspect": "102:218",
+      "packId": "coffee"
+    },
+    {
+      "id": "cof-19",
+      "label": "Coffee 19",
+      "src": "packs/coffee/cof-19.png",
+      "aspect": "95:214",
+      "packId": "coffee"
+    }
+  ]
+}

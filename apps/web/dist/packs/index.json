@@ -1,0 +1,76 @@
+{
+  "packs": [
+    {
+      "id": "cds",
+      "label": "CDs",
+      "version": 1,
+      "count": 28,
+      "defaultWidth": 32,
+      "manifest": "packs/cds/manifest.json"
+    },
+    {
+      "id": "cameras",
+      "label": "Cameras",
+      "version": 1,
+      "count": 10,
+      "defaultWidth": 48,
+      "manifest": "packs/cameras/manifest.json"
+    },
+    {
+      "id": "flowers",
+      "label": "Flowers",
+      "version": 1,
+      "count": 26,
+      "defaultWidth": 26,
+      "manifest": "packs/flowers/manifest.json"
+    },
+    {
+      "id": "scraps",
+      "label": "Scraps",
+      "version": 1,
+      "count": 20,
+      "defaultWidth": 22,
+      "manifest": "packs/scraps/manifest.json"
+    },
+    {
+      "id": "alphabets",
+      "label": "Alphabets",
+      "version": 1,
+      "count": 74,
+      "defaultWidth": 14,
+      "manifest": "packs/alphabets/manifest.json"
+    },
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "version": 1,
+      "count": 3,
+      "defaultWidth": 34,
+      "manifest": "packs/christmas/manifest.json"
+    },
+    {
+      "id": "jk",
+      "label": "JK",
+      "version": 1,
+      "count": 11,
+      "defaultWidth": 40,
+      "manifest": "packs/jk/manifest.json"
+    },
+    {
+      "id": "coffee",
+      "label": "Coffee",
+      "version": 1,
+      "count": 19,
+      "defaultWidth": 22,
+      "manifest": "packs/coffee/manifest.json"
+    },
+    {
+      "id": "songs",
+      "label": "Songs",
+      "version": 1,
+      "count": 15,
+      "defaultWidth": 34,
+      "manifest": "packs/songs/manifest.json"
+    }
+  ]
+}
