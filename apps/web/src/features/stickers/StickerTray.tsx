@@ -7,6 +7,14 @@ import { persistItem } from '../../storage/library';
 import { groupPacksByCategory, stickerStartWidth, useStickerPacks } from './registry';
 import styles from './StickerTray.module.css';
 
+
+const stickerUrl = (src?: string) => {
+  if (!src) return '';
+  const clean = src.replace(/^\/+/, '');
+  return clean.startsWith('packs/') ? `/${clean}` : `/packs/${clean}`;
+};
+
+
 export function StickerTray() {
   const shown = useBookState(s => s.tray);
   const packs = useStickerPacks();
@@ -95,7 +103,7 @@ export function StickerTray() {
       if (!ghost) {
         if (Math.hypot(ev.clientX - startX, ev.clientY - startY) < 8) return;
         ghost = document.createElement('img');
-        ghost.src = `/${sticker.src}`;
+        ghost.src = stickerUrl(sticker.src);
         ghost.className = styles.ghost;
         document.body.append(ghost);
       }
@@ -137,7 +145,7 @@ export function StickerTray() {
       const cache = await caches.open('sticker-packs');
       await cache.addAll([
         `/packs/${pack.id}/manifest.json`,
-        ...pack.items.map(sticker => `/${sticker.src}`),
+        ...pack.items.map(sticker => stickerUrl(sticker.src)),
       ]);
       setOfflineNote(`${pack.label} saved for offline use.`);
     } catch {
@@ -190,7 +198,7 @@ export function StickerTray() {
               if (event.key === 'Enter') void addSticker(sticker, pageInView());
             }}
           >
-            <img src={`/${sticker.src}`} alt={sticker.label} draggable={false} />
+            <img src={stickerUrl(sticker.src)} alt={sticker.label} draggable={false} />
           </button>
         ))}
       </div>
