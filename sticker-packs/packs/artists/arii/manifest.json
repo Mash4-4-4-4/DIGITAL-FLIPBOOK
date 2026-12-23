@@ -3,63 +3,324 @@
   "label": "arii",
   "category": "artists",
   "subCategory": "arii",
-  "version": 1,
-  "updatedAt": "2026-12-22T12:11:21.562446Z",
+  "version": 3,
+  "updatedAt": "2026-12-23T16:09:00.000Z",
   "items": [
     {
-      "id": "artists-arii-1105563408550843724",
+      "id": "artists-arii-sticker-01-1",
       "packId": "artists/arii",
-      "label": "1105563408550843724",
-      "src": "packs/artists/arii/1105563408550843724.webp",
-      "aspect": "178:379",
+      "label": "sticker_01_1",
+      "src": "packs/artists/arii/sticker_01_1.png",
+      "aspect": "1:1",
       "category": "artists",
       "subCategory": "arii",
       "tags": [
         "artists",
         "arii",
-        "1105563408550843724"
+        "sticker",
+        "01",
+        "1"
       ],
-      "updatedAt": "2026-12-21T19:48:37.101Z",
-      "driveId": "17C1RoU6Z-zrUOtLBFrD2LpZ6slHeuhqS"
+      "updatedAt": "2026-12-23T16:09:00.000Z"
     },
     {
-      "id": "artists-arii-ariana-grande-portadas",
+      "id": "artists-arii-sticker-01-2",
       "packId": "artists/arii",
-      "label": "Ariana Grande Portadas",
-      "src": "packs/artists/arii/ariana-grande-portadas.webp",
-      "aspect": "198:495",
+      "label": "sticker_01_2",
+      "src": "packs/artists/arii/sticker_01_2.png",
+      "aspect": "1:1",
       "category": "artists",
       "subCategory": "arii",
       "tags": [
         "artists",
         "arii",
-        "ariana",
-        "grande",
-        "portadas"
+        "sticker",
+        "01",
+        "2"
       ],
-      "updatedAt": "2026-12-21T19:49:15.580Z",
-      "driveId": "1CZ7hvshMBSJ4bpao55mi4YFRbjlVLljc"
+      "updatedAt": "2026-12-23T16:09:00.000Z"
     },
     {
-      "id": "artists-arii-ariana-grande-stickers-black-n-white",
+      "id": "artists-arii-sticker-02-1",
       "packId": "artists/arii",
-      "label": "Ariana Grande Stickers (Black n' White)",
-      "src": "packs/artists/arii/ariana-grande-stickers-black-n-white.webp",
-      "aspect": "478:379",
+      "label": "sticker_02_1",
+      "src": "packs/artists/arii/sticker_02_1.png",
+      "aspect": "1:1",
       "category": "artists",
       "subCategory": "arii",
       "tags": [
         "artists",
         "arii",
-        "ariana",
-        "grande",
-        "stickers",
-        "black",
-        "n",
-        "white"
+        "sticker",
+        "02",
+        "1"
       ],
-      "updatedAt": "2026-12-21T19:47:56.717Z",
-      "driveId": "1Yb3sp1LhoZViO1FmwIBL2cwP-bOgk7lf"
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-02-2",
+      "packId": "artists/arii",
+      "label": "sticker_02_2",
+      "src": "packs/artists/arii/sticker_02_2.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "02",
+        "2"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-02",
+      "packId": "artists/arii",
+      "label": "sticker_02",
+      "src": "packs/artists/arii/sticker_02.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "02"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-03-1",
+      "packId": "artists/arii",
+      "label": "sticker_03_1",
+      "src": "packs/artists/arii/sticker_03_1.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "03",
+        "1"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-03-2",
+      "packId": "artists/arii",
+      "label": "sticker_03_2",
+      "src": "packs/artists/arii/sticker_03_2.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "03",
+        "2"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-03",
+      "packId": "artists/arii",
+      "label": "sticker_03",
+      "src": "packs/artists/arii/sticker_03.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "03"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-04-2",
+      "packId": "artists/arii",
+      "label": "sticker_04_2",
+      "src": "packs/artists/arii/sticker_04_2.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "04",
+        "2"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-04-3",
+      "packId": "artists/arii",
+      "label": "sticker_04_3",
+      "src": "packs/artists/arii/sticker_04_3.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "04",
+        "3"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-04",
+      "packId": "artists/arii",
+      "label": "sticker_04",
+      "src": "packs/artists/arii/sticker_04.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "04"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-05-2",
+      "packId": "artists/arii",
+      "label": "sticker_05_2",
+      "src": "packs/artists/arii/sticker_05_2.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "05",
+        "2"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-05",
+      "packId": "artists/arii",
+      "label": "sticker_05",
+      "src": "packs/artists/arii/sticker_05.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "05"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-06-1",
+      "packId": "artists/arii",
+      "label": "sticker_06_1",
+      "src": "packs/artists/arii/sticker_06_1.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "06",
+        "1"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-06-9",
+      "packId": "artists/arii",
+      "label": "sticker_06_9",
+      "src": "packs/artists/arii/sticker_06_9.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "06",
+        "9"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-07-1",
+      "packId": "artists/arii",
+      "label": "sticker_07_1",
+      "src": "packs/artists/arii/sticker_07_1.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "07",
+        "1"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-07",
+      "packId": "artists/arii",
+      "label": "sticker_07",
+      "src": "packs/artists/arii/sticker_07.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "07"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-08",
+      "packId": "artists/arii",
+      "label": "sticker_08",
+      "src": "packs/artists/arii/sticker_08.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "08"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "id": "artists-arii-sticker-09",
+      "packId": "artists/arii",
+      "label": "sticker_09",
+      "src": "packs/artists/arii/sticker_09.png",
+      "aspect": "1:1",
+      "category": "artists",
+      "subCategory": "arii",
+      "tags": [
+        "artists",
+        "arii",
+        "sticker",
+        "09"
+      ],
+      "updatedAt": "2026-12-23T16:09:00.000Z"
     }
   ]
 }
