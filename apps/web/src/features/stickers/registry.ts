@@ -33,7 +33,6 @@ export const PACK_IDS = [
   'songs-back-frame-songs',
   'accessories',
   'cascets',
-  'digi-cams',
   'id-cards',
   'meme-pack',
 ] as const;
@@ -54,8 +53,8 @@ export const PACK_DEFAULTS: Record<string, number> = {
   'songs-back-frame-songs': 34,
   accessories: 26,
   artists: 26,
+  'artists/taylor': 26,
   cascets: 26,
-  'digi-cams': 26,
   'id-cards': 26,
   'meme-pack': 26,
 };
@@ -77,8 +76,8 @@ const PREFIX_TO_PACK: Record<string, string> = {
   acc: 'accessories',
   artist: 'artists',
   artists: 'artists',
+  taylor: 'artists/taylor',
   cascet: 'cascets',
-  digi: 'digi-cams',
   id: 'id-cards',
   meme: 'meme-pack',
 };
@@ -105,16 +104,27 @@ let cache: StickerPack[] | null = null;
 let loading: Promise<StickerPack[]> | null = null;
 const listeners = new Set<(packs: StickerPack[]) => void>();
 
+/** Normalizes any sticker image path so it always resolves under `/packs/`. */
+export function stickerUrl(src?: string): string {
+  if (!src) return '';
+  const clean = src.replace(/^\/+/, '');
+  return clean.startsWith('packs/') ? `/${clean}` : `/packs/${clean}`;
+}
+
 /** Resolves the pack directory name for a sticker ID prefix (e.g. `cam-01` -> `cameras`). */
 export function packIdForSticker(stickerId?: string): string {
-  const prefix = stickerId?.split('-')[0] ?? '';
+  if (!stickerId) return 'flowers';
+  if (stickerId.startsWith('artists-taylor-')) return 'artists/taylor';
+  const prefix = stickerId.split('-')[0] ?? '';
   return PREFIX_TO_PACK[prefix] ?? 'flowers';
 }
 
 /** Fallback image path derived purely from sticker ID before manifests finish loading. */
 export function stickerSrcFallback(stickerId?: string): string {
   if (!stickerId) return '';
-  return `/packs/${packIdForSticker(stickerId)}/${stickerId}.webp`;
+  const packId = packIdForSticker(stickerId);
+  const ext = packId === 'artists/taylor' ? 'png' : 'webp';
+  return `/packs/${packId}/${stickerId}.${ext}`;
 }
 
 /** Computes initial sticker width (% of page): manifest `w` wins, then tall strips (> 2.5) get 8%, else pack default. */
@@ -129,11 +139,21 @@ export function stickerStartWidth(sticker: StickerRef & { w?: number }, packId: 
 }
 
 async function fetchManifest(entry: IndexEntry): Promise<StickerPack> {
-  const response = await fetch(`/packs/${entry.manifest}`);
-  if (!response.ok) {
-    throw new Error(`Failed to load ${entry.id} (${response.status})`);
+  const clean = entry.manifest.replace(/^\/+/, '');
+  const url = clean.startsWith('packs/') ? `/${clean}` : `/packs/${clean}`;
+  const response = await fetch(url);
+  const contentType = response.headers.get('content-type') ?? '';
+  const text = await response.text();
+
+  if (
+    !response.ok ||
+    !contentType.includes('application/json') ||
+    text.trimStart().startsWith('<')
+  ) {
+    throw new Error(`Invalid manifest at ${url} (${response.status})`);
   }
-  const data = (await response.json()) as ManifestPayload;
+
+  const data = JSON.parse(text) as ManifestPayload;
   const id = data.id ?? entry.id;
   const category = data.category ?? entry.category ?? id.split('/')[0];
   const subCategory =
@@ -170,14 +190,15 @@ export function loadStickerPacks(): Promise<StickerPack[]> {
   }));
 
   loading = (async () => {
-    let entriesById = new Map<string, IndexEntry>(baseEntries.map(e => [e.id, e]));
+    const entriesById = new Map<string, IndexEntry>(baseEntries.map(e => [e.id, e]));
 
     try {
       const idxRes = await fetch('/packs/index.json');
-      if (idxRes.ok) {
-        const idxJson = (await idxRes.json()) as { packs?: IndexEntry[] };
+      const idxType = idxRes.headers.get('content-type') ?? '';
+      const idxText = await idxRes.text();
+      if (idxRes.ok && idxType.includes('application/json') && !idxText.trimStart().startsWith('<')) {
+        const idxJson = JSON.parse(idxText) as { packs?: IndexEntry[] };
         if (Array.isArray(idxJson.packs) && idxJson.packs.length > 0) {
-          // Keep known flat packs and merge all indexed entries (including `artists/<artist-name>`).
           for (const entry of idxJson.packs) {
             if (!entry?.id || !entry?.manifest) continue;
             entriesById.set(entry.id, entry);

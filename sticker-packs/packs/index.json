@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:11:22.776037Z",
+  "updatedAt": "2026-12-24T14:36:00.000Z",
   "packs": [
     {
       "id": "alphabets",
@@ -63,6 +63,26 @@
       "path": "artists/illit"
     },
     {
+      "id": "artists/jbbb",
+      "label": "jbbb",
+      "category": "artists",
+      "subCategory": "jbbb",
+      "version": 1,
+      "count": 26,
+      "manifest": "artists/jbbb/manifest.json",
+      "path": "artists/jbbb"
+    },
+    {
+      "id": "artists/leeserafimm",
+      "label": "leeserafimm",
+      "category": "artists",
+      "subCategory": "leeserafimm",
+      "version": 1,
+      "count": 12,
+      "manifest": "artists/leeserafimm/manifest.json",
+      "path": "artists/leeserafimm"
+    },
+    {
       "id": "artists/newjeans",
       "label": "newjeans",
       "category": "artists",
@@ -73,12 +93,22 @@
       "path": "artists/newjeans"
     },
     {
+      "id": "artists/taylor",
+      "label": "taylor",
+      "category": "artists",
+      "subCategory": "taylor",
+      "version": 1,
+      "count": 51,
+      "manifest": "artists/taylor/manifest.json",
+      "path": "artists/taylor"
+    },
+    {
       "id": "artists/weekend",
       "label": "weekend",
       "category": "artists",
       "subCategory": "weekend",
-      "version": 1,
-      "count": 1,
+      "version": 2,
+      "count": 31,
       "manifest": "artists/weekend/manifest.json",
       "path": "artists/weekend"
     },
@@ -254,7 +284,7 @@
       "id": "artists",
       "label": "artists",
       "path": "artists",
-      "count": 14,
+      "count": 133,
       "children": [
         {
           "id": "artists/arii",
@@ -297,6 +327,22 @@
           "version": 1
         },
         {
+          "id": "artists/jbbb",
+          "label": "jbbb",
+          "path": "artists/jbbb",
+          "count": 26,
+          "manifest": "artists/jbbb/manifest.json",
+          "version": 1
+        },
+        {
+          "id": "artists/leeserafimm",
+          "label": "leeserafimm",
+          "path": "artists/leeserafimm",
+          "count": 12,
+          "manifest": "artists/leeserafimm/manifest.json",
+          "version": 1
+        },
+        {
           "id": "artists/newjeans",
           "label": "newjeans",
           "path": "artists/newjeans",
@@ -305,12 +351,20 @@
           "version": 1
         },
         {
+          "id": "artists/taylor",
+          "label": "taylor",
+          "path": "artists/taylor",
+          "count": 51,
+          "manifest": "artists/taylor/manifest.json",
+          "version": 1
+        },
+        {
           "id": "artists/weekend",
           "label": "weekend",
           "path": "artists/weekend",
-          "count": 1,
+          "count": 31,
           "manifest": "artists/weekend/manifest.json",
-          "version": 1
+          "version": 2
         }
       ]
     },
@@ -360,6 +414,7 @@
       "path": "digi-cams",
       "count": 9,
       "manifest": "digi-cams/manifest.json",
+      "path": "digi-cams",
       "version": 1
     },
     {
