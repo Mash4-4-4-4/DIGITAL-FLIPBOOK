@@ -6,7 +6,7 @@ interface ScrapbookDb extends DBSchema {
   books: { key: string; value: Book };
   items: { key: string; value: Item; indexes: { 'by-book': string } };
   media: { key: string; value: { id: string; blob: Blob } };
-  queue: { key: number; value: { id?: number; method: 'PUT' | 'POST' | 'DELETE'; path: string; body?: unknown; createdAt: number } };
+  queue: { key: number; value: { id?: number; method: 'PUT' | 'POST' | 'PATCH' | 'DELETE'; path: string; body?: unknown; createdAt: number } };
 }
 let database: Promise<IDBPDatabase<ScrapbookDb>> | undefined;
 export const db = () => database ??= openDB<ScrapbookDb>('scrapbook-local', 1, {

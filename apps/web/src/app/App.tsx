@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Item } from '@scrapbook/shared';
 import { THEMES, PAPER, INK } from './theme';
 import { Book } from '../features/book/Book';
@@ -15,7 +15,7 @@ import { Sheet } from '../ui/Sheet';
 import { compressMedia } from '../storage/compression';
 import { storeMedia } from '../storage/db';
 import { persistBook, persistItem } from '../storage/library';
-import { enqueue } from '../storage/syncQueue';
+import { enqueue, flushQueue, isValidUuid, remapQueuedBookId } from '../storage/syncQueue';
 import { placement } from '../lib/geometry';
 import { useObjectUrl } from '../lib/useObjectUrl';
 import styles from './App.module.css';
@@ -23,13 +23,16 @@ import styles from './App.module.css';
 const API = import.meta.env.VITE_API_URL ?? 'http://localhost:3001';
 
 export function App() {
-  const { book, items, overlay, selectedId, noteOrigin, setOverlay, setBook, add, update, remove, hydrate } =
+  const { book, items, overlay, selectedId, noteOrigin, hydrated, setOverlay, setBook, replaceBookId, add, update, remove, hydrate } =
     useBookState();
   const [pending, setPending] = useState<{ blob: Blob; type: string }>();
   const [addingNote, setAddingNote] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
   const [syncStatus, setSyncStatus] = useState('Saved on this device');
   const [signedIn, setSignedIn] = useState(false);
+  const [userId, setUserId] = useState<string | undefined>();
+  const creatingBookRef = useRef(false);
+  const lastSyncedBookMetaRef = useRef('');
 
   const selected = items.find(item => item.id === selectedId);
   const theme = THEMES[book.themeIndex] ?? THEMES[0];
@@ -39,6 +42,7 @@ export function App() {
   useEffect(() => {
     void hydrate();
     void loadStickerPacks();
+    void flushQueue();
     const onStatus = (event: Event) => setSyncStatus((event as CustomEvent<string>).detail);
     const onFile = (event: Event) => void pick((event as CustomEvent<File>).detail);
     const onKey = (event: KeyboardEvent) => {
@@ -53,6 +57,7 @@ export function App() {
           if (!response.ok) return;
           const user = (await response.json()) as { id: string };
           setSignedIn(true);
+          setUserId(user.id);
           setBook({ ownerId: user.id });
         })
         .catch(() => setSyncStatus('Saved on this device'));
@@ -75,8 +80,59 @@ export function App() {
   }, [book]);
 
   useEffect(() => {
-    if (signedIn) void enqueue('PUT', `/books/${book.id}`, { book, items });
-  }, [book, items, signedIn]);
+    if (!hydrated || !signedIn) return;
+
+    // Promote a local-only placeholder book (e.g. 'local-book') once via POST /books.
+    if (!isValidUuid(book.id)) {
+      if (creatingBookRef.current) return;
+      creatingBookRef.current = true;
+      const oldId = book.id;
+      const payload = {
+        title: book.title || 'Your Photobook',
+        themeIndex: book.themeIndex,
+        coverConfig: {
+          tagline: book.tagline,
+          ...(book.coverColor ? { coverColor: book.coverColor } : {}),
+        },
+      };
+      void fetch(`${API}/books`, {
+        method: 'POST',
+        credentials: 'include',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+        .then(async response => {
+          if (!response.ok) {
+            setSyncStatus('Saved on this device');
+            return;
+          }
+          const created = (await response.json()) as { id: string };
+          if (!isValidUuid(created.id)) return;
+          await remapQueuedBookId(oldId, created.id);
+          await replaceBookId(created.id, userId);
+          lastSyncedBookMetaRef.current = JSON.stringify(payload);
+          setSyncStatus('Synced');
+          void flushQueue();
+        })
+        .catch(() => {
+          setSyncStatus('Saved on this device');
+        });
+      return;
+    }
+
+    const patchPayload = {
+      title: book.title || 'Your Photobook',
+      themeIndex: book.themeIndex,
+      coverConfig: {
+        tagline: book.tagline,
+        ...(book.coverColor ? { coverColor: book.coverColor } : {}),
+      },
+    };
+    const serialized = JSON.stringify(patchPayload);
+    if (lastSyncedBookMetaRef.current === serialized) return;
+    lastSyncedBookMetaRef.current = serialized;
+    void enqueue('PATCH', `/books/${book.id}`, patchPayload);
+  }, [book.id, book.title, book.tagline, book.themeIndex, book.coverColor, hydrated, signedIn, userId, replaceBookId]);
 
   const pick = async (file?: File) => {
     if (!file) return;

@@ -17,11 +17,13 @@ interface BookState {
   tray: boolean;
   status: string;
   selectedId?: string;
+  hydrated: boolean;
   hydrate: () => Promise<void>;
   add: (item: Item, blob?: Blob) => void;
   update: (item: Item) => void;
   remove: (id: string) => void;
   setBook: (patch: Partial<Book>) => void;
+  replaceBookId: (newId: string, ownerId?: string) => Promise<void>;
   setBlob: (id: string, blob?: Blob) => void;
   setFlip: (flipped: number, side: 0 | 1) => void;
   setPickPage: (page: number) => void;
@@ -64,6 +66,7 @@ export const useBookState = create<BookState>((set, get) => ({
   noteOrigin: undefined,
   tray: false,
   status: 'Saved on this device',
+  hydrated: false,
   hydrate: async () => {
     const library = await loadLibrary();
     set({
@@ -71,6 +74,7 @@ export const useBookState = create<BookState>((set, get) => ({
       items: library.items,
       blobs: library.blobs,
       single: window.innerWidth < 720,
+      hydrated: true,
     });
   },
   add: (item, blob) =>
@@ -90,6 +94,26 @@ export const useBookState = create<BookState>((set, get) => ({
     if (existing?.pairMediaId) void db().then(d => d.delete('media', existing.pairMediaId!));
   },
   setBook: patch => set(s => ({ book: { ...s.book, ...patch, updatedAt: Date.now() } })),
+  replaceBookId: async (newId, ownerId) => {
+    const state = get();
+    const oldId = state.book.id;
+    const nextBook: Book = {
+      ...state.book,
+      id: newId,
+      ...(ownerId ? { ownerId } : {}),
+      updatedAt: Date.now(),
+    };
+    const nextItems = state.items.map(item =>
+      item.bookId === oldId ? { ...item, bookId: newId } : item,
+    );
+    set({ book: nextBook, items: nextItems });
+    const database = await db();
+    await database.put('books', nextBook);
+    if (oldId !== newId) await database.delete('books', oldId);
+    for (const item of nextItems) {
+      if (item.bookId === newId) await database.put('items', item);
+    }
+  },
   setBlob: (id, blob) =>
     set(s => {
       const next = { ...s.blobs };

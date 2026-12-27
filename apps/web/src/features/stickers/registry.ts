@@ -27,14 +27,6 @@ export const PACK_IDS = [
   'jk',
   'coffee',
   'songs',
-  'moons',
-  'pages',
-  'vintagestamps',
-  'songs-back-frame-songs',
-  'accessories',
-  'cascets',
-  'id-cards',
-  'meme-pack',
 ] as const;
 
 export const PACK_DEFAULTS: Record<string, number> = {
@@ -190,7 +182,7 @@ export function loadStickerPacks(): Promise<StickerPack[]> {
   }));
 
   loading = (async () => {
-    const entriesById = new Map<string, IndexEntry>(baseEntries.map(e => [e.id, e]));
+    const entriesById = new Map<string, IndexEntry>();
 
     try {
       const idxRes = await fetch('/packs/index.json');
@@ -207,6 +199,13 @@ export function loadStickerPacks(): Promise<StickerPack[]> {
       }
     } catch (err) {
       console.warn('[stickers] index.json fallback:', err);
+    }
+
+    // Fall back only to verified core packs when index.json is unavailable or empty.
+    if (entriesById.size === 0) {
+      for (const entry of baseEntries) {
+        entriesById.set(entry.id, entry);
+      }
     }
 
     const results = await Promise.allSettled(
